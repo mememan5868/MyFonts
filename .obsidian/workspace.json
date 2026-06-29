@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "3e38fbb399c401fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "368081efeea69890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e84357ab5bf1f882",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "グラフビュー"
+            }
+          },
+          {
+            "id": "5e51fc3580af15de",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Fonts.base",
+                "viewName": "cards"
+              },
+              "icon": "lucide-layout-grid",
+              "title": "Fonts"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "edce62df8ff9ffe3",
+    "type": "split",
+    "children": [
+      {
+        "id": "59f86d98f200196e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dcff9863a0860289",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "796c96905164207a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "deaf6c863fadcbfd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "337cd877b910c5c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "c185dae92117a959",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23b5c7b764924506",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fonts.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Fontsへのバックリンク"
+            }
+          },
+          {
+            "id": "ef981ec533514150",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Fonts.base",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Fontsからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "04b49637a16a52db",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "04dab56fad1fbd84",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "34a4df69e0a302ae",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Fonts.base",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Fontsのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "5e51fc3580af15de",
+  "lastOpenFiles": [
+    "MarkDowns/19seg box.md",
+    "Fonts.base",
+    "MarkDowns/零ゴシック.md",
+    "MarkDowns/別世界アルファベット.md",
+    "MarkDowns/日暮れゴシック.md",
+    "MarkDowns/装甲明朝.md",
+    "MarkDowns/からかぜ.md",
+    "MarkDowns/瞬きノ明朝.md",
+    "MarkDowns/数式フォント.md",
+    "pictures/suukisi-font.jpg",
+    "MarkDowns/みぎかたあがり.md",
+    "pictures/19seg-box.jpg",
+    "pictures/zero-gothic.jpg",
+    "pictures/betsusekai-alphabet.jpg",
+    "pictures/higure-gothic.jpg",
+    "pictures/mabataki-no-mincho.jpg",
+    "pictures/migikata-agari.jpg",
+    "pictures/karakaze.jpg",
+    "pictures/soukou-mincho.jpg",
+    "MarkDowns",
+    "pictures",
+    "ようこそ.md"
+  ]
+}

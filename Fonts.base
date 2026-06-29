@@ -1,0 +1,9 @@
+views:
+  - type: cards
+    name: cards
+    filters:
+      and:
+        - file.inFolder("MarkDowns")
+    cardSize: 260
+    image: file.file
+    imageAspectRatio: 0.6
